@@ -1,3 +1,20 @@
+[project]
+name = "buttsborg"
+version = "0.1.0"
+description = "Personal Twitch chatbot that randomly replaces syllables/words with 'butt'."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "inflect==7.5.0",
+    "pyphen==0.17.2",
+    "python-dotenv==1.0.1",
+    "twitchio==2.10.0",
+]
+
+[tool.uv]
+package = false
+env-file = ".env"
+
 [tool.autopep8]
 max_line_length = 120
 
